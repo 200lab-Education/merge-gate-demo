@@ -2,5 +2,5 @@
 export const prices = [
   { id: "but-chi", name: "Bút chì", price: 5000 },
   { id: "vo-ke-ngang", name: "Vở kẻ ngang", price: 12000 },
-  { id: "thuoc-20cm", name: "Thước 20 cm", price: 8000 },
+  { id: "thuoc-20cm", name: "Thước 20 cm", price: "tám nghìn" },
 ];
